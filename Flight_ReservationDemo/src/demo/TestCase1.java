@@ -1,10 +1,21 @@
 package demo;
 
-public class TestCase1 {
+public interface TestCase1
+{
 
-	public static void main(String[] args) {
-		System.out.println("This is Testcase 1");
+	static void beforeTest()
+	{
+		System.out.println("Test 1");
+	}
+	default void afterTest()
+	{
+		System.out.println("Test 2");
+	}
+	default void duringTest()
+	{
+		System.out.println("Test 3");
+	}
 
 	}
 
-}
+
